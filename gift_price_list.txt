@@ -1,0 +1,12 @@
+Candy Bar, 500  
+Paperback Book, 700  
+Detergent, 1000  
+Headphones, 1400  
+Earmuffs, 2000  
+Bluetooth Stereo, 6000  
+Water Bottle, 300  
+Desk Lamp, 1200  
+USB Flash Drive, 800  
+Yoga Mat, 1500  
+Coffee Maker, 2500  
+Laptop Stand, 1800  
