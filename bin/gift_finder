@@ -1,0 +1,23 @@
+#!/usr/bin/env ruby
+
+require_relative '../app/services/gift_card_service'
+
+if __FILE__ == $0
+  filename = ARGV[0]
+  balance = ARGV[1].to_i
+  number_of_items = ARGV[2]&.to_i || 2
+
+  if filename.nil? || ARGV[1].nil? || balance.zero?
+    puts "Usage: #{File.basename(__FILE__)} <filename> <balance_in_cents> [number_of_items]"
+    exit 1
+  end
+
+  result = GiftCardService.run(filename, balance, number_of_items)
+  
+  if result[:error]
+    puts "Error: #{result[:error]}"
+    exit 1
+  else
+    puts result[:result]
+  end
+end 
